@@ -1,0 +1,85 @@
+.bg-gray{
+    background: #EAEEF1;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.profile-image{
+    position: relative;
+    display: inline-block;
+}
+
+.edit-image {
+    padding-top: 7px;
+    padding-right: 7px;
+    position: absolute;
+    right: 55px;
+    top: 55px;
+    display: none;
+}
+
+.spinner-center{
+    /*padding-top: 7px;*/
+    /*padding-right: 7px;*/
+    /*position: absolute;*/
+    /*right: 55px;*/
+    /*top: 55px;*/
+    /*display: none;*/
+
+    width: 50%;
+    height: 50%;
+    margin: auto;
+    padding: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.loading-image {
+    padding-top: 7px;
+    padding-right: 7px;
+    position: absolute;
+    right: 45px;
+    top: 25px;
+    display: none;
+}
+
+.profile-image:hover .edit-image{
+    display: block;
+}
+
+body #toast-container > div {
+    opacity: 1;
+}
+.toast-top-right {
+    top: 90px !important;
+    right: 12px !important;
+}
+
+/*Spinner*/
+.lds-dual-ring {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+}
+.lds-dual-ring:after {
+    content: " ";
+    display: block;
+    width: 14px;
+    height: 14px;
+    margin: 2px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    border-color: #fff transparent #fff transparent;
+    animation: lds-dual-ring 1.2s linear infinite;
+}
+@keyframes lds-dual-ring {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
